@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiktok Live Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🐍 SNAKE GAME - TIKTOK LIVE</h1>
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-label">👤 FOLLOWERS:</span>
+                    <span class="stat-value" id="followCount">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">❤️ LIKES:</span>
+                    <span class="stat-value" id="likeCount">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">🎁 GIFTS:</span>
+                    <span class="stat-value" id="giftCount">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div class="event-feed" id="eventFeed">
+                <div class="feed-title">📊 Live Events</div>
+                <div id="feedContent"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🎮 Use Arrow Keys or WASD to Control | Status: <span id="status" class="status-connected">🟢 Connected</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
